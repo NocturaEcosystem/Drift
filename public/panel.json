@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "name": "Noctura Space",
+        "icon": "/tauri.svg",
+        "exec": "echo hi"
+    },
+    {
+        "id": 2,
+        "name": "Other app",
+        "icon": "/vite.svg",
+        "exec": "echo hello"
+    },
+    {
+        "id": 3,
+        "name": "Other app",
+        "icon": "/vite.svg",
+        "exec": "echo hello"
+    },
+    {
+        "id": 4,
+        "name": "Other app",
+        "icon": "/vite.svg",
+        "exec": "echo hello"
+    }
+    
+]

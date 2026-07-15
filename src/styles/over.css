@@ -1,0 +1,82 @@
+.over-wrap {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    top: -72vh;
+    left:0vw;
+    width: 90vw;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 75vh;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background-color: var(--strongPrimaryColor);
+    padding: 2vh;
+    transition: all var(--reactTime) ease;
+}
+.over-wrap > *:active {
+    transform: scale(--scaleAmnt);
+}
+
+.cardBox {
+    display: flex;
+    width: 100%;
+    margin-left: -3vw;
+    height: fit-content;
+    justify-content: space-evenly;
+}
+
+.cardex {
+    width: 15vh;
+    height: 15vh;
+    margin-top: 8vh;
+    transform: calc(scale(--scaleAmnt) - 0.4);
+}
+
+.cardexclock {
+    width: 15vh;
+    height: 15vh;
+    margin-top: 8vh;
+    outline: 2px solid black;
+    transform: calc(scale(--scaleAmnt) - 0.4);
+}
+
+.scrolls {
+    display: flex;
+    margin-right: 9vw;
+    flex-direction: column;
+    gap: 2vh;
+    margin-top: 5vh;
+    align-items: flex-end;
+}
+
+.scroll {
+    height: 5vh;
+    outline: 2px solid black;
+    width: 73vw;
+    background-color: var(--strongPrimaryColor);
+    border-radius: var(--radi);
+}
+
+
+.cardexMusic {
+    width: 80vw;
+    height: 17vh;
+    margin-top: 5vh;
+    background-color: var(--strongPrimaryColor);
+    align-self: center;
+}
+
+.cuteLine {
+    z-index: -1000;
+    height: 1vh;
+    width: 70vw;
+    margin-left: unset;
+    margin-top: 3vh;
+    align-self: center;
+    background-color: var(--strongPrimaryColor);
+}
+
+.over-wrap:active{
+    top: 0vh;
+}
