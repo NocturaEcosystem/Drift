@@ -1,0 +1,25 @@
+.panel-wrap {
+    position: absolute;
+    display: grid;
+    width: 100%;
+    --base-height: 28px;
+    --safe-top: env(safe-area-inset-top, 0px);
+    height: calc(var(--base-height) + var(--safe-top));
+    padding-top: var(--safe-top);
+    background-color: var(--lightPrimaryColor);
+    top: 0;
+    left: 0;
+    align-items: center;
+}
+
+.panel-left {
+    justify-content: flex-start;
+    margin-left: 10px;
+    font-weight: 550;
+}
+
+.panel-left {
+    justify-content: flex-end;
+    margin-left: 10px;
+    font-weight: 550;
+}

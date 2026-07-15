@@ -1,0 +1,31 @@
+.indecator-wraper {
+    position: absolute;
+    display: flex;
+    background-color: var(--primaryColor);
+    width: fit-content;
+    height: 2vh;
+    padding: 2vh;
+    border-radius: calc(var(--radi) + 2px);
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 20vh;
+    justify-content: center;
+    align-items: center;
+    gap: 2vw;
+    transition: all var(--reactTime) ease;
+}
+
+.dot {
+    width: 10px;
+    height: 10px ;
+    border-radius: 50%;
+    transition: all var(--reactTime) ease;
+}
+
+.dot[data-on="true"] {
+    background-color: var(--superPrimaryContrast);
+}
+
+.dot[data-on="false"] {
+    background-color: var(--primaryContrast);
+}
