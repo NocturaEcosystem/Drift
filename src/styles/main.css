@@ -9,6 +9,10 @@ html, body .app{
     background: transparent;
 }
 
+.app {
+    display: flex;
+}
+
 .card {
     display: flex;
     flex-direction: column;

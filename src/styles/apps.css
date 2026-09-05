@@ -1,0 +1,12 @@
+.apps-container {
+  position: absolute;
+  display: grid;
+  grid-template-columns: repeat(4, 48px);
+  grid-template-rows: repeat(5, 48px);
+  grid-auto-flow: dense;
+  gap: 40px 32px;
+  padding: 1vh;
+  top: 50%;
+  left: 50%;
+  transform: translate(-52%, -58%);
+}
