@@ -1,5 +1,6 @@
 * {
     font-family: "Manrope", sans-serif;
+    -webkit-user-select: none;
 }
 
 html, body .app{

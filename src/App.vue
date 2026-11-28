@@ -9,11 +9,10 @@ import apps from './components/apps.vue';
 <style src="./styles/main.css"></style>
 
 <template>
-  <apps></apps>
+  <apps />
   <topPanel />
   <dock />
   
-  <over />
 
   <!--<workspaceIndicator />-->
 </template>

@@ -1,12 +1,20 @@
 .apps-container {
-  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.apps-page {
+  flex: 0 0 auto;
+  position: relative;
   display: grid;
-  grid-template-columns: repeat(4, 48px);
-  grid-template-rows: repeat(5, 48px);
+  grid-template-columns: repeat(3, 72px);
+  grid-template-rows: repeat(5, 64px);
   grid-auto-flow: dense;
   gap: 40px 32px;
+  width: fit-content;
   padding: 1vh;
-  top: 50%;
+  margin-top: -50%;
   left: 50%;
-  transform: translate(-52%, -58%);
+  transform: translate(-50%, 50%);
 }
