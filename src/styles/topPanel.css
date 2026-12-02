@@ -20,3 +20,31 @@
     left: 3vw;
     font-weight: 550;
 }
+
+
+.panel-card-container {
+    display: flex;
+    width: 100vw;
+    overflow-x: auto;
+    gap: 20px;
+    padding-inline: 8vw;
+    box-sizing: border-box;
+    scrollbar-width: none;
+}
+
+
+
+.panel-card {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    margin-top: 5vh;
+    height: 75%;
+    width: 75vw;
+    border-radius: var(--radi);
+    padding: 2vh;
+    background-color: var(--primaryFocus);
+    overflow-y: auto;
+    gap: 15px;
+    backdrop-filter: blur(12px);
+}

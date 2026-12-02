@@ -1,27 +1,42 @@
 [
     {
-        "id": 1,
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 7,
         "name": "Noctura Space",
         "icon": "/tauri.svg",
-        "exec": "echo hi"
+        "exec": "echo hi",
+        "i": 0
     },
     {
-        "id": 2,
-        "name": "Other app",
+        "x": 1,
+        "y": 0,
+        "w": 1,
+        "h": 7,
+        "name": "Terminal",
         "icon": "/vite.svg",
-        "exec": "echo hello"
+        "exec": "kitty",
+        "i": 1
     },
     {
-        "id": 3,
-        "name": "Other app",
-        "icon": "/vite.svg",
-        "exec": "echo hello"
+        "x": 2,
+        "y": 0,
+        "w": 1,
+        "h": 7,
+        "name": "Browser",
+        "icon": "/tauri.svg",
+        "exec": "firefox",
+        "i": 2
     },
     {
-        "id": 4,
-        "name": "Other app",
+        "x": 3,
+        "y": 0,
+        "w": 1,
+        "h": 7,
+        "name": "Code Editor",
         "icon": "/vite.svg",
-        "exec": "echo hello"
+        "exec": "code",
+        "i": 3
     }
-    
 ]

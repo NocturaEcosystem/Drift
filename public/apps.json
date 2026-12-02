@@ -1,0 +1,162 @@
+[
+    {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 7,
+        "name": "Noctura Space",
+        "icon": "/tauri.svg",
+        "exec": "echo hi",
+        "i": 0
+    },
+    {
+        "x": 1,
+        "y": 0,
+        "w": 1,
+        "h": 7,
+        "name": "Terminal",
+        "icon": "/vite.svg",
+        "exec": "kitty",
+        "i": 1
+    },
+    {
+        "x": 2,
+        "y": 0,
+        "w": 1,
+        "h": 7,
+        "name": "Browser",
+        "icon": "/tauri.svg",
+        "exec": "firefox",
+        "i": 2
+    },
+    {
+        "x": 3,
+        "y": 0,
+        "w": 1,
+        "h": 7,
+        "name": "Code Editor",
+        "icon": "/vite.svg",
+        "exec": "code",
+        "i": 3
+    },
+    {
+        "x": 0,
+        "y": 1,
+        "w": 1,
+        "h": 7,
+        "name": "Files",
+        "icon": "/tauri.svg",
+        "exec": "nautilus",
+        "i": 4
+    },
+    {
+        "x": 1,
+        "y": 1,
+        "w": 1,
+        "h": 7,
+        "name": "Music",
+        "icon": "/vite.svg",
+        "exec": "spotify",
+        "i": 5
+    },
+    {
+        "x": 2,
+        "y": 1,
+        "w": 1,
+        "h": 7,
+        "name": "Notes",
+        "icon": "/tauri.svg",
+        "exec": "obsidian",
+        "i": 6
+    },
+    {
+        "x": 3,
+        "y": 1,
+        "w": 1,
+        "h": 7,
+        "name": "Settings",
+        "icon": "/vite.svg",
+        "exec": "echo settings",
+        "i": 7
+    },
+    {
+        "x": 0,
+        "y": 2,
+        "w": 1,
+        "h": 7,
+        "name": "System Monitor",
+        "icon": "/tauri.svg",
+        "exec": "btop",
+        "i": 8
+    },
+    {
+        "x": 1,
+        "y": 2,
+        "w": 1,
+        "h": 7,
+        "name": "Design",
+        "icon": "/vite.svg",
+        "exec": "figma-linux",
+        "i": 9
+    },
+    {
+        "x": 2,
+        "y": 2,
+        "w": 1,
+        "h": 7,
+        "name": "Chat",
+        "icon": "/tauri.svg",
+        "exec": "discord",
+        "i": 10
+    },
+    {
+        "x": 3,
+        "y": 2,
+        "w": 1,
+        "h": 7,
+        "name": "Calculator",
+        "icon": "/vite.svg",
+        "exec": "gnome-calculator",
+        "i": 11
+    },
+    {
+        "x": 0,
+        "y": 3,
+        "w": 1,
+        "h": 7,
+        "name": "Media Player",
+        "icon": "/tauri.svg",
+        "exec": "mpv",
+        "i": 12
+    },
+    {
+        "x": 1,
+        "y": 3,
+        "w": 1,
+        "h": 7,
+        "name": "Image Viewer",
+        "icon": "/vite.svg",
+        "exec": "loupe",
+        "i": 13
+    },
+    {
+        "x": 2,
+        "y": 3,
+        "w": 1,
+        "h": 7,
+        "name": "Archive",
+        "icon": "/tauri.svg",
+        "exec": "file-roller",
+        "i": 14
+    },
+    {
+        "x": 3,
+        "y": 3,
+        "w": 1,
+        "h": 7,
+        "name": "Launcher",
+        "icon": "/vite.svg",
+        "exec": "rofi -show drun",
+        "i": 15
+    }
+]

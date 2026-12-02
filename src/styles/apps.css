@@ -1,3 +1,9 @@
+.test {
+  width: 95vw;
+  margin-top: 12vh;
+  height: 75vh !important;
+}
+
 .apps-container {
   display: flex;
   align-items: center;
@@ -18,3 +24,4 @@
   left: 50%;
   transform: translate(-50%, 50%);
 }
+

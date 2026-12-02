@@ -63,7 +63,12 @@ function panelEnd(e: PointerEvent) {
         @pointerup="panelEnd"
         @pointercancel="panelEnd"
     >
-    
+      <div class="panel-card-container">
+        <div class="panel-card"></div>
+        <div class="panel-card"></div>
+        <div class="panel-card"></div>
+        <div class="panel-card"></div>
+      </div>
     </div>
 </template>
 

@@ -38,3 +38,24 @@ topPanel.vue  -  🟡 Changed
 apps.vue      -  🟡 Changed
 
 ```
+---
+# 📁 Architecture change / ⭐ New Feature - V-1-0-2
+
+**Time**: 02/12/2026 - 06:44 PM
+**Status**: 🌗 Partially Complete
+
+## Summary
+Made smoother grid, with apps being able to move postiions by making use of
+grid-layout-plus library.
+
+## Notice
+Pinned apps on the panel is on panel.json, and normal apps are on apps.json
+⚠️ THIS ARCHITECTURE IS EXPECTED TO CHANGE LATER
+⚠️ MULTIPLE PAGES OF APP IS NOT SUPPORTED YET BUT WILL BE SOON
+
+## Things that were added/changed
+```
+apps.vue      -  🟡 Changed
+topPanel.vue  -  🟡 Changed
+
+```
