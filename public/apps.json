@@ -158,5 +158,165 @@
         "icon": "/vite.svg",
         "exec": "rofi -show drun",
         "i": 15
+    },
+    {
+        "x": 4,
+        "y": 0,
+        "w": 1,
+        "h": 7,
+        "name": "Calendar",
+        "icon": "/tauri.svg",
+        "exec": "gnome-calendar",
+        "i": 16
+    },
+    {
+        "x": 5,
+        "y": 0,
+        "w": 1,
+        "h": 7,
+        "name": "Mail",
+        "icon": "/vite.svg",
+        "exec": "thunderbird",
+        "i": 17
+    },
+    {
+        "x": 6,
+        "y": 0,
+        "w": 1,
+        "h": 7,
+        "name": "Git Client",
+        "icon": "/tauri.svg",
+        "exec": "lazygit",
+        "i": 18
+    },
+    {
+        "x": 7,
+        "y": 0,
+        "w": 1,
+        "h": 7,
+        "name": "Docker",
+        "icon": "/vite.svg",
+        "exec": "lazydocker",
+        "i": 19
+    },
+    {
+        "x": 4,
+        "y": 1,
+        "w": 1,
+        "h": 7,
+        "name": "Screen Recorder",
+        "icon": "/tauri.svg",
+        "exec": "obs",
+        "i": 20
+    },
+    {
+        "x": 5,
+        "y": 1,
+        "w": 1,
+        "h": 7,
+        "name": "Audio Mixer",
+        "icon": "/vite.svg",
+        "exec": "pavucontrol",
+        "i": 21
+    },
+    {
+        "x": 6,
+        "y": 1,
+        "w": 1,
+        "h": 7,
+        "name": "Clipboard",
+        "icon": "/tauri.svg",
+        "exec": "cliphist list",
+        "i": 22
+    },
+    {
+        "x": 7,
+        "y": 1,
+        "w": 1,
+        "h": 7,
+        "name": "Color Picker",
+        "icon": "/vite.svg",
+        "exec": "hyprpicker",
+        "i": 23
+    },
+    {
+        "x": 4,
+        "y": 2,
+        "w": 1,
+        "h": 7,
+        "name": "Screenshot",
+        "icon": "/tauri.svg",
+        "exec": "flameshot gui",
+        "i": 24
+    },
+    {
+        "x": 5,
+        "y": 2,
+        "w": 1,
+        "h": 7,
+        "name": "Password Vault",
+        "icon": "/vite.svg",
+        "exec": "bitwarden",
+        "i": 25
+    },
+    {
+        "x": 6,
+        "y": 2,
+        "w": 1,
+        "h": 7,
+        "name": "RSS Reader",
+        "icon": "/tauri.svg",
+        "exec": "newsboat",
+        "i": 26
+    },
+    {
+        "x": 7,
+        "y": 2,
+        "w": 1,
+        "h": 7,
+        "name": "Terminal Multiplexer",
+        "icon": "/vite.svg",
+        "exec": "tmux",
+        "i": 27
+    },
+    {
+        "x": 4,
+        "y": 3,
+        "w": 1,
+        "h": 7,
+        "name": "Network Manager",
+        "icon": "/tauri.svg",
+        "exec": "nm-connection-editor",
+        "i": 28
+    },
+    {
+        "x": 5,
+        "y": 3,
+        "w": 1,
+        "h": 7,
+        "name": "Bluetooth",
+        "icon": "/vite.svg",
+        "exec": "blueman-manager",
+        "i": 29
+    },
+    {
+        "x": 6,
+        "y": 3,
+        "w": 1,
+        "h": 7,
+        "name": "Package Manager",
+        "icon": "/tauri.svg",
+        "exec": "echo packages",
+        "i": 30
+    },
+    {
+        "x": 7,
+        "y": 3,
+        "w": 1,
+        "h": 7,
+        "name": "Session Lock",
+        "icon": "/vite.svg",
+        "exec": "swaylock",
+        "i": 31
     }
 ]

@@ -2,7 +2,6 @@
 import topPanel from './components/topPanel.vue';
 import dock from "./components/panel.vue";
 import workspaceIndicator from './components/workspace.vue';
-import over from './components/over.vue';
 import apps from './components/apps.vue';
 
 document.addEventListener("contextmenu", (e) => {
@@ -20,7 +19,7 @@ document.addEventListener("contextmenu", (e) => {
   <dock />
   
 
-  <!--<workspaceIndicator />-->
+  <workspaceIndicator style="display: none;"/>
 </template>
 
 <style></style>

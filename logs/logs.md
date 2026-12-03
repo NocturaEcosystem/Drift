@@ -17,7 +17,6 @@ src/  -  🟢 Added
 src-tauri/  -  🟢 Added
 logs/  -  🟢 Added
 .gitignore  -  🟡 Changed
-
 ```
 ---
 # ⭐ New Feature - V-1-0-1
@@ -26,8 +25,8 @@ logs/  -  🟢 Added
 **Status**: 🌗 Partially Complete
 
 ## Summary
-Added scroll feature for app grid (Work in progress)
-Added panel ontop
+- Added scroll feature for app grid (Work in progress)
+- Added panel ontop
 
 ## Notice
 Expect major changes to the app grid and top panel ontop
@@ -36,7 +35,6 @@ Expect major changes to the app grid and top panel ontop
 ```
 topPanel.vue  -  🟡 Changed
 apps.vue      -  🟡 Changed
-
 ```
 ---
 # 📁 Architecture change / ⭐ New Feature - V-1-0-2
@@ -49,13 +47,42 @@ Made smoother grid, with apps being able to move postiions by making use of
 grid-layout-plus library.
 
 ## Notice
-Pinned apps on the panel is on panel.json, and normal apps are on apps.json
-⚠️ THIS ARCHITECTURE IS EXPECTED TO CHANGE LATER
-⚠️ MULTIPLE PAGES OF APP IS NOT SUPPORTED YET BUT WILL BE SOON
+- Pinned apps on the panel is on panel.json, and normal apps are on apps.json
+- ⚠️ THIS ARCHITECTURE IS EXPECTED TO CHANGE LATER
+- ⚠️ MULTIPLE PAGES OF APP IS NOT SUPPORTED YET BUT WILL BE SOON
 
 ## Things that were added/changed
 ```
 apps.vue      -  🟡 Changed
 topPanel.vue  -  🟡 Changed
+```
+---
+# ⭐ New Feature - V-1-0-3
 
+**Time**: 04/12/2026 - 1:04 AM
+**Status**: 🌘 Detected
+
+## Summary
+- Added smoother animation to top panel
+- Add multiple workspace feature
+
+## Notice
+- The scroll for the overflow-x, its controlled manually in type script.
+- The formula for x and y positions for apps work like this.
+
+$$ i = \text{app number/index} $$
+$$ n = i-1 $$
+$$ y = 4 * DIV(n, 16) + MOD(n, 4) $$
+$$ x = MOD(DIV(n, 4), 4) $$
+- So its like a repeating 4x4 square
+- The top panel effect is made using transition in css
+- THIS HOWEVER MAKES MOVING THE TOP PANEL SLOWLY CLUNKY, AN ISSUE THAT WILL BE FIXED LATER
+- logs were also cleaned up
+
+
+## Things that were added/changed
+```
+over.vue/over.css  -  🔴 Deleted
+apps.vue/apps.css  -  🟡 Changed
+topPanel.css       -  🟡 Changed
 ```
