@@ -64,10 +64,18 @@ function panelEnd(e: PointerEvent) {
         @pointercancel="panelEnd"
     >
       <div class="panel-card-container">
-        <div class="panel-card"></div>
-        <div class="panel-card"></div>
-        <div class="panel-card"></div>
-        <div class="panel-card"></div>
+        <div class="panel-card">
+          <!-- Volume & Brightness-->
+        </div>
+        <div class="panel-card">
+          <!-- Control buttons -->
+        </div>
+        <div class="panel-card">
+          <!-- Messages -->
+        </div>
+        <div class="panel-card">
+          <!-- Music playing -->
+        </div>
       </div>
     </div>
 </template>

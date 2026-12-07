@@ -70,10 +70,10 @@ topPanel.vue  -  🟡 Changed
 - The scroll for the overflow-x, its controlled manually in type script.
 - The formula for x and y positions for apps work like this.
 
-$$ i = \text{app number/index} $$
+$$ i = \text{app number or index, starting from 1} $$
 $$ n = i-1 $$
-$$ y = 4 * DIV(n, 16) + MOD(n, 4) $$
-$$ x = MOD(DIV(n, 4), 4) $$
+$$ x = 4 * DIV(n, 16) + MOD(n, 4) $$
+$$ y = MOD(DIV(n, 4), 4) $$
 - So its like a repeating 4x4 square
 - The top panel effect is made using transition in css
 - THIS HOWEVER MAKES MOVING THE TOP PANEL SLOWLY CLUNKY, AN ISSUE THAT WILL BE FIXED LATER
@@ -85,4 +85,27 @@ $$ x = MOD(DIV(n, 4), 4) $$
 over.vue/over.css  -  🔴 Deleted
 apps.vue/apps.css  -  🟡 Changed
 topPanel.css       -  🟡 Changed
+```
+---
+# ⭐ New Feature / 📁 Architecture change - V-1-0-4
+
+**Time**: 07/12/2026 - 07:21 PM
+**Status**: 🌗 Partially Complete
+
+## Summary
+Changed the way apps metadata would be stored
+
+## Notice
+- Ideas for what would be in each card in the top panel has been set (check `topPanel.vue`)
+- Formulas have been implemented to find x, y positions of app based on their index, so those
+values are no longer stored in `apps.json`
+- Formulas from `V-1-0-3` had been corrected
+- Multiple pages for app grid is now supported
+
+
+## Things that were added/changed
+```
+apps.vue      -  🟡 Changed
+topPanel.vue  -  🟡 Changed
+
 ```

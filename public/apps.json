@@ -1,322 +1,338 @@
 [
     {
-        "x": 0,
-        "y": 0,
         "w": 1,
         "h": 7,
         "name": "Noctura Space",
         "icon": "/tauri.svg",
-        "exec": "echo hi",
-        "i": 0
+        "exec": "echo hi"
     },
     {
-        "x": 1,
-        "y": 0,
         "w": 1,
         "h": 7,
         "name": "Terminal",
         "icon": "/vite.svg",
-        "exec": "kitty",
-        "i": 1
+        "exec": "kitty"
     },
     {
-        "x": 2,
-        "y": 0,
         "w": 1,
         "h": 7,
         "name": "Browser",
         "icon": "/tauri.svg",
-        "exec": "firefox",
-        "i": 2
+        "exec": "firefox"
     },
     {
-        "x": 3,
-        "y": 0,
         "w": 1,
         "h": 7,
         "name": "Code Editor",
         "icon": "/vite.svg",
-        "exec": "code",
-        "i": 3
+        "exec": "code"
     },
     {
-        "x": 0,
-        "y": 1,
         "w": 1,
         "h": 7,
         "name": "Files",
         "icon": "/tauri.svg",
-        "exec": "nautilus",
-        "i": 4
+        "exec": "nautilus"
     },
     {
-        "x": 1,
-        "y": 1,
         "w": 1,
         "h": 7,
         "name": "Music",
         "icon": "/vite.svg",
-        "exec": "spotify",
-        "i": 5
+        "exec": "spotify"
     },
     {
-        "x": 2,
-        "y": 1,
         "w": 1,
         "h": 7,
         "name": "Notes",
         "icon": "/tauri.svg",
-        "exec": "obsidian",
-        "i": 6
+        "exec": "obsidian"
     },
     {
-        "x": 3,
-        "y": 1,
         "w": 1,
         "h": 7,
         "name": "Settings",
         "icon": "/vite.svg",
-        "exec": "echo settings",
-        "i": 7
+        "exec": "echo settings"
     },
     {
-        "x": 0,
-        "y": 2,
         "w": 1,
         "h": 7,
         "name": "System Monitor",
         "icon": "/tauri.svg",
-        "exec": "btop",
-        "i": 8
+        "exec": "btop"
     },
     {
-        "x": 1,
-        "y": 2,
         "w": 1,
         "h": 7,
         "name": "Design",
         "icon": "/vite.svg",
-        "exec": "figma-linux",
-        "i": 9
+        "exec": "figma-linux"
     },
     {
-        "x": 2,
-        "y": 2,
         "w": 1,
         "h": 7,
         "name": "Chat",
         "icon": "/tauri.svg",
-        "exec": "discord",
-        "i": 10
+        "exec": "discord"
     },
     {
-        "x": 3,
-        "y": 2,
         "w": 1,
         "h": 7,
         "name": "Calculator",
         "icon": "/vite.svg",
-        "exec": "gnome-calculator",
-        "i": 11
+        "exec": "gnome-calculator"
     },
     {
-        "x": 0,
-        "y": 3,
         "w": 1,
         "h": 7,
         "name": "Media Player",
         "icon": "/tauri.svg",
-        "exec": "mpv",
-        "i": 12
+        "exec": "mpv"
     },
     {
-        "x": 1,
-        "y": 3,
         "w": 1,
         "h": 7,
         "name": "Image Viewer",
         "icon": "/vite.svg",
-        "exec": "loupe",
-        "i": 13
+        "exec": "loupe"
     },
     {
-        "x": 2,
-        "y": 3,
         "w": 1,
         "h": 7,
         "name": "Archive",
         "icon": "/tauri.svg",
-        "exec": "file-roller",
-        "i": 14
+        "exec": "file-roller"
     },
     {
-        "x": 3,
-        "y": 3,
         "w": 1,
         "h": 7,
         "name": "Launcher",
         "icon": "/vite.svg",
-        "exec": "rofi -show drun",
-        "i": 15
+        "exec": "rofi -show drun"
     },
     {
-        "x": 4,
-        "y": 0,
         "w": 1,
         "h": 7,
         "name": "Calendar",
         "icon": "/tauri.svg",
-        "exec": "gnome-calendar",
-        "i": 16
+        "exec": "gnome-calendar"
     },
     {
-        "x": 5,
-        "y": 0,
         "w": 1,
         "h": 7,
         "name": "Mail",
         "icon": "/vite.svg",
-        "exec": "thunderbird",
-        "i": 17
+        "exec": "thunderbird"
     },
     {
-        "x": 6,
-        "y": 0,
         "w": 1,
         "h": 7,
         "name": "Git Client",
         "icon": "/tauri.svg",
-        "exec": "lazygit",
-        "i": 18
+        "exec": "lazygit"
     },
     {
-        "x": 7,
-        "y": 0,
         "w": 1,
         "h": 7,
         "name": "Docker",
         "icon": "/vite.svg",
-        "exec": "lazydocker",
-        "i": 19
+        "exec": "lazydocker"
     },
     {
-        "x": 4,
-        "y": 1,
         "w": 1,
         "h": 7,
         "name": "Screen Recorder",
         "icon": "/tauri.svg",
-        "exec": "obs",
-        "i": 20
+        "exec": "obs"
     },
     {
-        "x": 5,
-        "y": 1,
         "w": 1,
         "h": 7,
         "name": "Audio Mixer",
         "icon": "/vite.svg",
-        "exec": "pavucontrol",
-        "i": 21
+        "exec": "pavucontrol"
     },
     {
-        "x": 6,
-        "y": 1,
         "w": 1,
         "h": 7,
         "name": "Clipboard",
         "icon": "/tauri.svg",
-        "exec": "cliphist list",
-        "i": 22
+        "exec": "cliphist list"
     },
     {
-        "x": 7,
-        "y": 1,
         "w": 1,
         "h": 7,
         "name": "Color Picker",
         "icon": "/vite.svg",
-        "exec": "hyprpicker",
-        "i": 23
+        "exec": "hyprpicker"
     },
     {
-        "x": 4,
-        "y": 2,
         "w": 1,
         "h": 7,
         "name": "Screenshot",
         "icon": "/tauri.svg",
-        "exec": "flameshot gui",
-        "i": 24
+        "exec": "flameshot gui"
     },
     {
-        "x": 5,
-        "y": 2,
         "w": 1,
         "h": 7,
         "name": "Password Vault",
         "icon": "/vite.svg",
-        "exec": "bitwarden",
-        "i": 25
+        "exec": "bitwarden"
     },
     {
-        "x": 6,
-        "y": 2,
         "w": 1,
         "h": 7,
         "name": "RSS Reader",
         "icon": "/tauri.svg",
-        "exec": "newsboat",
-        "i": 26
+        "exec": "newsboat"
     },
     {
-        "x": 7,
-        "y": 2,
         "w": 1,
         "h": 7,
         "name": "Terminal Multiplexer",
         "icon": "/vite.svg",
-        "exec": "tmux",
-        "i": 27
+        "exec": "tmux"
     },
     {
-        "x": 4,
-        "y": 3,
         "w": 1,
         "h": 7,
         "name": "Network Manager",
         "icon": "/tauri.svg",
-        "exec": "nm-connection-editor",
-        "i": 28
+        "exec": "nm-connection-editor"
     },
     {
-        "x": 5,
-        "y": 3,
         "w": 1,
         "h": 7,
         "name": "Bluetooth",
         "icon": "/vite.svg",
-        "exec": "blueman-manager",
-        "i": 29
+        "exec": "blueman-manager"
     },
     {
-        "x": 6,
-        "y": 3,
         "w": 1,
         "h": 7,
         "name": "Package Manager",
         "icon": "/tauri.svg",
-        "exec": "echo packages",
-        "i": 30
+        "exec": "echo packages"
     },
     {
-        "x": 7,
-        "y": 3,
         "w": 1,
         "h": 7,
         "name": "Session Lock",
         "icon": "/vite.svg",
-        "exec": "swaylock",
-        "i": 31
+        "exec": "swaylock"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "Document Viewer",
+        "icon": "/tauri.svg",
+        "exec": "evince"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "Text Editor",
+        "icon": "/vite.svg",
+        "exec": "nvim"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "Database Client",
+        "icon": "/tauri.svg",
+        "exec": "dbeaver"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "API Client",
+        "icon": "/vite.svg",
+        "exec": "insomnia"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "Video Editor",
+        "icon": "/tauri.svg",
+        "exec": "kdenlive"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "3D Modeler",
+        "icon": "/vite.svg",
+        "exec": "blender"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "Vector Graphics",
+        "icon": "/tauri.svg",
+        "exec": "inkscape"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "Photo Editor",
+        "icon": "/vite.svg",
+        "exec": "gimp"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "Disk Analyzer",
+        "icon": "/tauri.svg",
+        "exec": "baobab"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "Partition Manager",
+        "icon": "/vite.svg",
+        "exec": "gparted"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "Firewall",
+        "icon": "/tauri.svg",
+        "exec": "gufw"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "System Logs",
+        "icon": "/vite.svg",
+        "exec": "journalctl -f"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "Virtual Machines",
+        "icon": "/tauri.svg",
+        "exec": "virt-manager"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "Torrent Client",
+        "icon": "/vite.svg",
+        "exec": "qbittorrent"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "E-Book Reader",
+        "icon": "/tauri.svg",
+        "exec": "foliate"
+    },
+    {
+        "w": 1,
+        "h": 7,
+        "name": "Weather",
+        "icon": "/vite.svg",
+        "exec": "gnome-weather"
     }
 ]
