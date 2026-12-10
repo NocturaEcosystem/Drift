@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { GridItem, GridLayout } from 'grid-layout-plus';
 import { computed, Ref, ref, onMounted } from 'vue';
+import AppGrids from './appGrids.vue';
+
 
 interface AppItem {
     x: number;
@@ -34,7 +36,6 @@ function mod(dividend: number, divisor: number): number {
     }
     return dividend % divisor;
 }
-
 
 const apps: Ref<AppItem[]> = ref([])
 onMounted(async () => {
@@ -94,14 +95,14 @@ const cols = computed(() => pages.value * colsPerPage)
 const canvasWidth = computed(() => viewportWidth.value * pages.value)
 const appsGrid = ref<HTMLElement | null>()
 function handlePageSwitch() {
-    if (appsGrid.value && appsGrid.value.scrollLeft > canvasWidth.value) {
-        appsGrid.value.scrollLeft = viewportWidth.value ;
+    if (appsGrid.value && appsGrid.value.scrollLeft > (canvasWidth.value + viewportWidth.value)) {
+        appsGrid.value.scrollLeft = canvasWidth.value + viewportWidth.value ;
     }
 }
 </script>
 
 <template>
-    <div ref="appsGrid" @scroll="handlePageSwitch" :style="{ overflow: 'auto', scrollbarWidth: 'none'}">
+    <div ref="appsGrid" @scrollend="" @scroll="handlePageSwitch" class="appGridParent">
         <GridLayout 
             class="test"
             :style="{ width: `${canvasWidth}px`}"
@@ -123,7 +124,7 @@ function handlePageSwitch() {
                 :w="item.w"
                 :h="item.h"
                 :i="item.i"
-                :key="item.i"
+                :key="item.i"Notifications
                 :static="false"
             >
                 <div class="app-wrap" :data-name="item.name" :data-exec="item.exec">
@@ -132,6 +133,7 @@ function handlePageSwitch() {
             </GridItem>
 
         </GridLayout>
+        <AppGrids />
     </div>
 </template>
 

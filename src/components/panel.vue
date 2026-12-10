@@ -32,10 +32,11 @@ onUnmounted(() => {
 
 <template>
     <div class="dock">
-        <div v-for="app in panel" :key="app.id"
-           class="app-wrap"
-           :data-name="app.name"
-           :data-exec="app.exec"
+        <div v-for="app in panel"
+            :key="app.id"
+            class="app-wrap"
+            :data-name="app.name"
+            :data-exec="app.exec"
         >
             <img class="app-ico" :src="app.icon">
         </div>

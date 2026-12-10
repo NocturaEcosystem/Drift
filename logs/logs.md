@@ -109,3 +109,24 @@ apps.vue      -  🟡 Changed
 topPanel.vue  -  🟡 Changed
 
 ```
+---
+# ⭐ New Feature / 🐛 Bug fix - V-1-0-5
+
+**Time**: 10/12/2026 - 08:29 PM
+**Status**: 🌗 Partially Complete
+
+## Summary
+- Added App grids and search feature at the end of pages
+
+## Notice
+- Changed the way maximum scroll length is controled
+- `appGrids.vue` is where the code for app grids is stored (not in `apps.vue`)
+- Added search feature
+- Fixed some bugs
+
+## Things that were added/changed
+```
+appGrids.vue  -  🟢 Added
+apps.vue      -  🟡 Changed
+
+```

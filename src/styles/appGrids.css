@@ -1,0 +1,67 @@
+.global-app-grid {
+    display: flex;
+    flex-direction: column;
+    width: 90vw;
+    height: 70vh;
+    margin-top: 10vh;
+    gap: 3vh;
+}
+
+.global-app-grid > * {
+    margin-left: 47%;
+    transform: translateX(-50%);
+}
+
+.search-bar {
+    background-color: var(--primaryColor);
+    padding: 16px;
+    height: 3vh;
+    border-radius: 10px;
+    outline: 2px solid black;
+    width: 80vw;
+}
+
+.app-cubes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-flow: row;
+    width: 80vw;
+    height: 55vh;
+    padding: 16px;
+    background-color: var(--primaryColor);
+    border-radius: 10px;
+    outline: 2px solid black;
+    overflow-y: auto;
+    gap: 20px;
+    justify-content: center;
+    scrollbar-width: none
+}
+
+.app-cube {
+    display: flex;
+    outline: 1px solid black;
+    width: 35vw;
+    height: 35vw;
+    border-radius: 12px;
+    background-color: var(--secondaryColor);
+    transition: background-color 0.2s ease;
+    flex-direction: column;
+    backdrop-filter: blur(12px);
+}
+
+.app-cube:active {
+    background-color: var(--lightPrimaryColor);
+}
+
+.app-grid-title {
+    color: var(--superPrimaryContrast);
+    font-size: 12px;
+    text-align: center;
+    margin-top: 5%;
+}
+
+.app-grid-icon{
+    width: 60%;
+    height: 60%;
+    margin: auto;
+}
