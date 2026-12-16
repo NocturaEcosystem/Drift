@@ -130,3 +130,27 @@ appGrids.vue  -  🟢 Added
 apps.vue      -  🟡 Changed
 
 ```
+---
+# ⭐ New Feature / 🐛 Bug fix - V-1-0-6
+
+**Time**: 17/12/2026 - 1:04 AM
+**Status**: 🌗 Partially Complete
+
+## Summary
+- Dimention effect is added
+- Customization panel is not complete yet
+- The search grid feature was fixed (originally, there would be no default apps
+  when the shell was first launched)
+
+## Notice
+- The app grid is not complete, but it wont be updated in a while
+- The customization panel wont also be updated soon, but it will be updated after some time
+- Changed the way panels are loaded in `App.vue`
+
+## Things that were added/changed
+```
+customize.vue/.css  -  🟢 Added
+appGrids.vue        -  🟡 Changed
+App.vue             -  🟡 Changed
+
+```

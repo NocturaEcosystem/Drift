@@ -12,46 +12,43 @@ interface appsStructure {
 }
 
 const searchQuery = ref<string>("")
-const allApps = ref<Record<string, appsStructure[]>>({});
-let defaultApp: Record<string, appsStructure[]> = {};
-let apps = ref<Record<string, appsStructure[]>>({});
+const defaultApp = ref<Record<string, appsStructure[]>>({})
 
-
-
-onMounted(async() => {
-    let rawData: Record<string, appsStructure[]> = await invoke('get_apps');
+onMounted(async () => {
+    let rawData: Record<string, appsStructure[]> = await invoke('get_apps')
     for (const category in rawData) {
         if (Array.isArray(rawData[category])) {
             rawData[category] = rawData[category].map(app => ({
-            ...app,
-            icon: app.icon ? `app-icon://localhost${app.icon}` : '/tauri.svg'
-            }));
+                ...app,
+                icon: app.icon ? `app-icon://localhost${app.icon}` : '/tauri.svg'
+            }))
         }
     }
     rawData = Object.fromEntries(
         Object.entries(rawData).sort(([a], [b]) =>
             a.localeCompare(b)
         )
-    );
-    defaultApp = rawData
-    apps.value = rawData
+    )
+    defaultApp.value = rawData
 })
 
-apps = computed(() => {
+const apps = computed(() => {
     const query = searchQuery.value.trim().toLowerCase()
-    if (query == "") {
-        return defaultApp
+    if (query === "") {
+        return defaultApp.value
     }
-    let res: Record<string, appsStructure[]> = {};
-    for (const [catName, catArr] of Object.entries(defaultApp)) {
-        const option = {
-            keys: ['name'],
-            threshold: 0.4
-        }
-        const fuse = new Fuse(catArr, option)
+
+    const res: Record<string, appsStructure[]> = {}
+    const fuseOptions = {
+        keys: ['name'],
+        threshold: 0.4
+    }
+
+    for (const [catName, catArr] of Object.entries(defaultApp.value)) {
+        const fuse = new Fuse(catArr, fuseOptions)
         const searchResult = fuse.search(query)
         const filter = searchResult.map((result) => result.item)
-        if (filter.length != 0) {
+        if (filter.length !== 0) {
             res[catName] = filter
         }
     }
