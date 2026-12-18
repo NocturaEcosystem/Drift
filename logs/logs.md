@@ -154,3 +154,24 @@ appGrids.vue        -  🟡 Changed
 App.vue             -  🟡 Changed
 
 ```
+---
+# ⭐ New Feature - V-1-0-7
+
+**Time**: 18/12/2026 - 09:29 PM
+**Status**: 🌗 Partially Complete
+
+## Summary
+- App grids can expand and give detailed app list
+- Knob files made
+
+## Notice
+- The app grid style is not  complete yet
+- The knob files will be changed in the next commit
+- The customization panel may be changed
+
+## Things that were added/changed
+```
+appGrids.vue/.css  -  🟡 Changed
+knob.vue/.css      -  🟡 Changed
+
+```

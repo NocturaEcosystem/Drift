@@ -5,6 +5,7 @@ import workspaceIndicator from './components/workspace.vue';
 import apps from './components/apps.vue';
 import { onBeforeUnmount, ref, Ref } from 'vue'
 import customize from './components/customize.vue';
+import knob from './components/knob.vue';
 
 const ground = ref<HTMLElement | null>()
 const dockShow = ref<boolean>(true)
@@ -75,6 +76,7 @@ onBeforeUnmount(cancelHold)
     <topPanel />
     <dock v-show="dockShow"/>
     <customize v-show="customizeShow"/>
+    <knob />
   </div>
 
 
