@@ -7,6 +7,7 @@ import { onBeforeUnmount, ref, Ref } from 'vue'
 import customize from './components/customize.vue';
 import knob from './components/knob.vue';
 
+const knob_ref = ref<InstanceType<typeof knob>| null>(null)
 const ground = ref<HTMLElement | null>()
 const dockShow = ref<boolean>(true)
 const customizeShow = ref<boolean>(false)
@@ -76,7 +77,7 @@ onBeforeUnmount(cancelHold)
     <topPanel />
     <dock v-show="dockShow"/>
     <customize v-show="customizeShow"/>
-    <knob />
+    <knob ref="knob_ref"/>
   </div>
 
 

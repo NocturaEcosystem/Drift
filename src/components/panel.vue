@@ -1,27 +1,36 @@
 <script setup lang="ts">
 import { onMounted, onUnmounted, ref } from 'vue'
+import { appDataDir, join } from '@tauri-apps/api/path';
+import { BaseDirectory, exists, readTextFile } from '@tauri-apps/plugin-fs';
 
 const panel = ref<any>(null);
 let interval: number;
 
-const PANELSETTINGPATH = "../../public/panel.json"
+const PANELSETTINGPATH = ref('')
 
 onMounted(async () => {
-    const data = await fetch(PANELSETTINGPATH);
-    let prevConfig = await data.json();
-
-    panel.value = prevConfig;
+    let prevRaw = '';
 
     async function checkUpdate() {
-        const data = await fetch(PANELSETTINGPATH);
-        const config = await data.json();
+        const fileExists = await exists('panel.json', {
+            baseDir: BaseDirectory.AppData,
+        });
+        if (!fileExists) return;
 
-        if (JSON.stringify(config) !== JSON.stringify(prevConfig)) {
-            prevConfig = config;
-            panel.value = config;
+        const raw = await readTextFile('panel.json', {
+            baseDir: BaseDirectory.AppData,
+        });
+
+        if (raw !== prevRaw) {
+            prevRaw = raw;
+            panel.value = JSON.parse(raw);
         }
     }
 
+    const fullPath = await join(await appDataDir(), 'panel.json');
+    console.log('Reading from:', fullPath);
+
+    await checkUpdate();
     interval = window.setInterval(checkUpdate, 5000);
 });
 

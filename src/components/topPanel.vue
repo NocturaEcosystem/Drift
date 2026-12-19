@@ -51,11 +51,27 @@ function panelEnd(e: PointerEvent) {
 
 };
 
+let time = ref("")
+
+function updateTime() {
+  let date = new Date();
+  const hour_24 = date.getHours();
+  const month   = String(date.toLocaleString("en-US", { month: "short" }));
+  const day     = String(date.getDate());
+
+  const AM_PM   = hour_24 <= 12 ? "AM" : "PM"
+  const hour    = String(hour_24 % 12 || 12);
+  const minute = String(date.getMinutes());
+
+  time.value = `${month} ${day} - ${hour}:${minute} ${AM_PM}`
+}
+
+window.setInterval(updateTime, 1000)
 
 </script>
 
 <template>
-    <span class="time-set">Jul 14 4:23 PM</span>
+    <span class="time-set">{{ time }}</span>
     <div class="panel-wrap"
         :style="{ transform: `translateY(${currentY}px)` }"
         @pointerdown="panelStart"

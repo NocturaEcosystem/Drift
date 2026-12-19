@@ -175,3 +175,25 @@ appGrids.vue/.css  -  🟡 Changed
 knob.vue/.css      -  🟡 Changed
 
 ```
+---
+# ⭐ New Feature / 📁 Architecture change - V-1-0-8
+
+**Time**: 19/12/2026 - 01:32 PM
+**Status**: 🌗 Partially Complete
+
+## Summary
+- Time on the top panel has been given a high z-index so it stays on top
+- Time on the top panell now updates
+- Knob has been made for volume/brightness
+
+## Notice
+- Panel.json has been moved from public/ to app dir this will happen with other public/ files too
+- The customization panel and public/ files directory will be changed next
+
+## Things that were added/changed
+```
+panel.vue      -  🟡 Changed
+topPanel.vue   -  🟡 Changed
+knob.vue/.vss  -  🟢 Added
+
+```
