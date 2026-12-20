@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { GridItem, GridLayout } from 'grid-layout-plus';
 import { computed, Ref, ref, onMounted } from 'vue';
+import { BaseDirectory, exists, readTextFile } from '@tauri-apps/plugin-fs';
 import AppGrids from './appGrids.vue';
+
 
 
 interface AppItem {
@@ -40,11 +42,15 @@ function mod(dividend: number, divisor: number): number {
 const apps: Ref<AppItem[]> = ref([])
 onMounted(async () => {
     try {
-        const response = await fetch(`${import.meta.env.BASE_URL}apps.json`);
-        if (!response.ok) {
-            throw new Error(`HTTP error! status: ${response.status}`);
-        }
-        let RawApps = (await response.json()) as RawAppItem[];
+
+        const fileExists = await exists('apps.json', {
+            baseDir: BaseDirectory.AppData,
+        });
+        if (!fileExists) throw new Error("Error, file dosent exist");
+        const raw = await readTextFile('apps.json', {
+            baseDir: BaseDirectory.AppData,
+        });
+        let RawApps = JSON.parse(raw) as RawAppItem[];
         for (const [index, app] of RawApps.entries()) {
             let temp: AppItem = {
                 x: 4 * div(index, 16) + mod(index, 4),

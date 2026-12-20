@@ -12,6 +12,7 @@
     touch-action: none; 
     border-radius: 12px;
     transition: transform 0.1s ease;
+    backdrop-filter: blur(2px);
 }
 
 

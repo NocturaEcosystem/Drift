@@ -14,11 +14,14 @@
     padding-right: 1.5vw;
     justify-content: center;
     gap: 2vw;
+    backdrop-filter: blur(2px);
 }
 
 .app-wrap {
     width: 62px;
     height: 62px;
+    backdrop-filter: blur(10px);
+    /* outline: 3px solid var(--primaryColor); /* future idea?? */
 }
 
 .app-ico {

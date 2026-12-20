@@ -28,7 +28,6 @@ onMounted(async () => {
     }
 
     const fullPath = await join(await appDataDir(), 'panel.json');
-    console.log('Reading from:', fullPath);
 
     await checkUpdate();
     interval = window.setInterval(checkUpdate, 5000);

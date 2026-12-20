@@ -189,11 +189,41 @@ knob.vue/.css      -  🟡 Changed
 ## Notice
 - Panel.json has been moved from public/ to app dir this will happen with other public/ files too
 - The customization panel and public/ files directory will be changed next
+- Permissions changed for file access
 
 ## Things that were added/changed
 ```
 panel.vue      -  🟡 Changed
 topPanel.vue   -  🟡 Changed
 knob.vue/.vss  -  🟢 Added
+
+```
+---
+# ⭐ New Feature / 📁 Architecture change - V-1-0-9
+
+**Time**: 20/12/2026 - 07:29 PM
+**Status**: 🌗 Partially Complete
+
+## Summary
+- Added background image option
+- Moved from depending public/ files to appdir
+- File permisions changed + previous notice (V-1-0-8) tweaked
+- Tauri version changed
+- Styles changed to have blured effect
+
+## Notice
+- The button to change background, right now, its just for functionality
+- Customization will further changed later
+- The top panel will be changed next
+- The background image isnt stored persistently (yet)
+- Tauri was moved from 2.13 -> 2.11
+- Many styles were changed 
+- But its not that bad, its just an extra `backdrop-filter: blur(apx)`. where `a` is a number :)
+
+## Things that were added/changed
+```
+customize.vue  -  🟡 Changed
+panel.vue      -  🟡 Changed
+styles/        -  🟡 Changed
 
 ```
