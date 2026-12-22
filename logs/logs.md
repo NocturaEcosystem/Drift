@@ -227,3 +227,22 @@ panel.vue      -  🟡 Changed
 styles/        -  🟡 Changed
 
 ```
+---
+# ⭐ New Feature - V-1-0-10
+
+**Time**: 22/12/2026 - 07:50 PM
+**Status**: 🌗 Partially Complete
+
+## Summary
+Added UI for top panel with no functionality (yet)
+
+## Notice
+The letters and their meanings are listed in the `topPanel.vue` file
+The expanded app grid will be changed next
+The customization panel will also be changed next
+
+## Things that were added/changed
+```
+topPanel.vue/.css  -  🟡 Changed
+
+```
