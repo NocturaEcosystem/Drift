@@ -5,6 +5,7 @@ import { ref } from 'vue';
 const isDragging = ref(false);
 const startY = ref(0);
 const currentY = ref(0);
+const panel = ref<HTMLElement | null>(null)
 
 function vhToPx(vh: number): number {
   return (vh * window.innerHeight) / 100;
@@ -35,21 +36,34 @@ function panelMove(e: PointerEvent) {
 function panelEnd(e: PointerEvent) {
   if (!isDragging.value) return;
   isDragging.value = false;
-  
+
   const el = e.currentTarget as HTMLElement;
   if (el.hasPointerCapture(e.pointerId)) {
     el.releasePointerCapture(e.pointerId);
   }
-  let halfPoint = vhToPx((-53.5 - 10) / 2) // slightly offset
-  if (currentY.value == halfPoint) {
-    currentY.value = 0
-  } else if(currentY.value > halfPoint) {
-    currentY.value = 0
-  } else {
-    currentY.value = vhToPx(-53.5)
-  }
 
-};
+  const halfPoint = vhToPx((-53.5 - 10) / 2);
+  const collapsedY = vhToPx(-53.5);
+
+  if (currentY.value >= halfPoint) {
+    if (panel.value) {
+      panel.value.style.transform = "translateY(10px)";
+    }
+    setTimeout(() => {
+      currentY.value = 0;
+      if (panel.value) panel.value.style.transform = "";
+    }, 100);
+  } else {
+    const delta = collapsedY - currentY.value; // only animate the remaining push-up
+    if (panel.value) {
+      panel.value.style.transform = `translateY(${delta}px)`;
+    }
+    setTimeout(() => {
+      currentY.value = collapsedY;
+      if (panel.value) panel.value.style.transform = "";
+    }, 100);
+  }
+}
 
 let time = ref("")
 
@@ -73,11 +87,12 @@ window.setInterval(updateTime, 1000)
 <template>
     <span class="time-set">{{ time }}</span>
     <div class="panel-wrap"
-        :style="{ transform: `translateY(${currentY}px)` }"
+        :style="{ marginTop: `${currentY}px` }"
         @pointerdown="panelStart"
         @pointermove="panelMove"
         @pointerup="panelEnd"
         @pointercancel="panelEnd"
+        ref="panel"
     >
       <div class="panel-card-container">
         <div class="panel-card">

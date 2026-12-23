@@ -1,15 +1,12 @@
 .global-app-grid {
     display: flex;
     flex-direction: column;
+    align-items: center;
     width: 90vw;
     height: 70vh;
     margin-top: 10vh;
     gap: 3vh;
-}
-
-.global-app-grid > * {
-    margin-left: 47%;
-    transform: translateX(-50%);
+    margin-left: -2.6%;
 }
 
 .search-bar {
@@ -37,7 +34,7 @@
     gap: 20px;
     justify-content: center;
     scrollbar-width: none;
-    transition: all var(--reactTime) ease;
+    transition: all 0.2s ease;
 }
 
 .app-cube {
@@ -47,30 +44,47 @@
     height: 35vw;
     border-radius: 12px;
     background-color: var(--secondaryColor);
-    transition: all var(--reactTime) ease;
+    transition: all 0.2s ease;
     flex-direction: column;
     backdrop-filter: blur(12px);
     font-size: 12px;
 }
 
-.app-cube.zoom {
+.app-cube.zoom { /* Yes i made it preety 4 u <3 */
     display: grid;
-    gap: 12px;
+    position: fixed;
+
     z-index: 9999;
-    position: absolute;
     width: 87.5vw;
     height: 87.5vw;
-    top: 50%;
-    left: 50%;
+    max-width: 90dvh;
+    max-height: 90dvh;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+    grid-auto-flow: column;
+    grid-auto-columns: calc((90% - 24px) / 3);
+    gap: 12px;
+
+    inset: 50% auto auto 50%;
     transform: translate(-50%, -50%);
+    margin-top: 10%;
+    margin-left: 0.5%;
+
     outline: none;
     backdrop-filter: blur(16px);
-    font-size: 24px;
-    grid-template-rows: repeat(2, minmax(0, 1fr));
-    overflow-y: auto;
-    grid-auto-flow: column;
+
+
+
 }
 
+.app-cube.zoom > * {
+    width: 62px;
+    height: 62px;
+    margin-left: 30%;
+}
 .app-cube:active {
     background-color: var(--lightPrimaryColor);
 }

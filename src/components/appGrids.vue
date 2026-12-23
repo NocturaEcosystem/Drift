@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { invoke } from '@tauri-apps/api/core'
-import { ref, computed, onMounted } from 'vue';
+import { ref, computed, onMounted, type CSSProperties } from 'vue';
 import Fuse from "fuse.js";
 
 
@@ -14,6 +14,7 @@ interface appsStructure {
 const searchQuery = ref<string>("")
 const defaultApp = ref<Record<string, appsStructure[]>>({})
 const app_cubes = ref<HTMLElement | null>()
+const pointer_state = ref<CSSProperties['pointerEvents']>('auto')
 
 onMounted(async () => {
     let rawData: Record<string, appsStructure[]> = await invoke('get_apps')
@@ -39,8 +40,12 @@ function listApps(event: MouseEvent) {
     if (el.classList.contains("zoom")) {
         el.classList.remove("zoom")
         zoom.value = "None"
+        pointer_state.value = 'auto'
+        el.style.removeProperty('pointer-events');
     } else {
         el.classList.add("zoom")
+        el.style.pointerEvents = 'auto'
+        pointer_state.value = 'none'
         if (el.dataset.catagory) {
             zoom.value = el.dataset.catagory
         }
@@ -88,14 +93,14 @@ const displayApps = computed(() => { // This will store apps that would be displ
 </script>
 
 <template>
-    <div class="global-app-grid">
+    <div class="global-app-grid" :style="{ pointerEvents: pointer_state }">
         <div class="search-bar">
             <input style='all: unset; margin-left: 12px; width: 100%;' placeholder="Search..." v-model="searchQuery"/>
         </div>
         <div class="app-cubes" ref="app_cubes">
             <template v-for="(appList, categoryName) in displayApps" :key="categoryName">
                 <div v-if="appList && appList.length > 0" class="app-cube" :data-catagory="categoryName" @click="listApps($event)">
-                    <div class="app-grid-title">{{ categoryName }}</div>
+                    <div v-if="zoom == 'None'" class="app-grid-title">{{ categoryName }}</div>
                     <template v-for="app in appList">
                         <img :src="app.icon" class="app-grid-icon"/>
                     </template>

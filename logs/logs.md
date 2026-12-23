@@ -246,3 +246,25 @@ The customization panel will also be changed next
 topPanel.vue/.css  -  🟡 Changed
 
 ```
+---
+# 🐛 Bug fix - V-1-0-11
+
+**Time**: 23/12/2026 - 03:16 PM
+**Status**: 🌕 Complete
+
+## Summary
+- Fixed topPanel animation (no more shutter)
+- Fixed extended app grid display (they are arragned neatly now)
+
+## Notice
+- The topPanel makes use of `margin-top` for movement due to cursor, and makes use of
+`transform` for automated movement (check `topPanel.vue`)
+- The extended app grid lists all apps is a 3 by inf (row, col) order, where 3 rows take up
+90% of the width given, and apps arranged column by colum (so 0,0 then 0,1 then 0,2 then 1,0... (x, y))
+
+## Things that were added/changed
+```
+topPanel.vue/.css  -  🟡 Changed
+appGrid.vue/.css   -  🟡 Changed
+
+```

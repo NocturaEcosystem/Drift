@@ -2,9 +2,7 @@
     position: absolute;
     display: flex;
     width: 100%;
-    --base-height: 60vh;
-    --safe-top: env(safe-area-inset-top, 0px);
-    height: calc(var(--base-height) + var(--safe-top));
+    height: 60%;
     padding-top: var(--safe-top);
     background-color: var(--primaryColor);
     top: -6px;
