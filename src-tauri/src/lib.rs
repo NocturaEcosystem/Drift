@@ -1,8 +1,8 @@
 mod utils;
 use utils::AppInfo;
 use std::collections::HashMap;
-use std::fs;
 use tauri::utils::config::WebviewUrl;
+use tauri::WebviewWindowBuilder;
 
 #[tauri::command]
 fn get_apps() -> HashMap<String, Vec<AppInfo>> {
@@ -12,12 +12,44 @@ fn get_apps() -> HashMap<String, Vec<AppInfo>> {
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
+        .setup(|app| {
+            let frontend = std::env::var("DRIFT_FRONTEND").unwrap_or_else(|_| "OSD".to_string());
+
+            let label = match frontend.as_str() {
+                "Widgets" => "widgets",
+                "MiddleGround" => "middleground",
+                "Background" => "background",
+                _ => "osd",
+            };
+
+            // Read the dynamic port directly from the environment set by dev.mjs
+            #[cfg(debug_assertions)]
+            let url = {
+                let port = std::env::var("VITE_PORT").unwrap_or_else(|_| "1421".to_string());
+                WebviewUrl::External(format!("http://localhost:{}", port).parse().unwrap())
+            };
+
+            #[cfg(not(debug_assertions))]
+            let url = WebviewUrl::App(format!("../frontends/{}/index.html", frontend).into());
+
+            let window = WebviewWindowBuilder::new(app, label, url)
+                .title("Lepus")
+                .transparent(true)
+                .decorations(false)
+                .resizable(false)
+                //.maximized(true) // Since this will be debugged in a computer, maximized wont work for ui design 
+                .inner_size(360.0, 800.0)
+                .build()?;
+                
+            window.open_devtools();
+            Ok(())
+        })
         .register_asynchronous_uri_scheme_protocol("app-icon", |_app, request, responder| {
             let path = request.uri().path();
             let decoded_path = urlencoding::decode(path)
                 .map(|p| p.into_owned())
                 .unwrap_or_else(|_| path.to_string());
-            match fs::read(&decoded_path) {
+            match std::fs::read(&decoded_path) {
                 Ok(bytes) => {
                     let mime_type = if decoded_path.ends_with(".svg") {
                         "image/svg+xml"

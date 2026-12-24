@@ -1,13 +1,10 @@
 <script setup lang="ts">
-import topPanel from './components/topPanel.vue';
 import dock from "./components/panel.vue";
 import workspaceIndicator from './components/workspace.vue';
 import apps from './components/apps.vue';
 import { onBeforeUnmount, ref, Ref } from 'vue'
 import customize from './components/customize.vue';
-import knob from './components/knob.vue';
 
-const knob_ref = ref<InstanceType<typeof knob>| null>(null)
 const ground = ref<HTMLElement | null>()
 const dockShow = ref<boolean>(true)
 const customizeShow = ref<boolean>(false)
@@ -59,8 +56,6 @@ document.addEventListener("contextmenu", (e) => {
 onBeforeUnmount(cancelHold)
 
 </script>
-<style src="./styles/vars.css"></style>
-<style src="./styles/main.css"></style>
 
 <template>
   <div class="ground" ref="ground"
@@ -74,13 +69,13 @@ onBeforeUnmount(cancelHold)
   </div>
 
   <div class="AT"> <!-- AT = Always on top/above-->
-    <topPanel />
     <dock v-show="dockShow"/>
     <customize v-show="customizeShow"/>
-    <knob ref="knob_ref"/>
   </div>
 
 
 </template>
 
 <style src="../src/styles/app.css"></style>
+<style src="./styles/vars.css"></style>
+<style src="./styles/main.css"></style>

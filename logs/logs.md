@@ -268,3 +268,23 @@ topPanel.vue/.css  -  🟡 Changed
 appGrid.vue/.css   -  🟡 Changed
 
 ```
+---
+# 📁 Architecture change - V-1-0-12
+
+**Time**: 24/12/2026 - 03:16 PM
+**Status**: 🌕 Complete
+
+## Summary
+- Seperated UI into layers
+
+## Notice
+- The Seperation is similar to that of Lepus, but not maximized and set to (800, 360)
+- Blur and UI will be fixed later
+- The next update will include Drift properly working with the nyx-server
+
+## Things that were added/changed
+```
+src/       -  🔴 Deleted
+frontend/  -  🟢 Added
+
+```

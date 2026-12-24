@@ -1,0 +1,42 @@
+[
+    {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 7,
+        "name": "Noctura Space",
+        "icon": "/tauri.svg",
+        "exec": "echo hi",
+        "i": 0
+    },
+    {
+        "x": 1,
+        "y": 0,
+        "w": 1,
+        "h": 7,
+        "name": "Terminal",
+        "icon": "/vite.svg",
+        "exec": "kitty",
+        "i": 1
+    },
+    {
+        "x": 2,
+        "y": 0,
+        "w": 1,
+        "h": 7,
+        "name": "Browser",
+        "icon": "/tauri.svg",
+        "exec": "firefox",
+        "i": 2
+    },
+    {
+        "x": 3,
+        "y": 0,
+        "w": 1,
+        "h": 7,
+        "name": "Code Editor",
+        "icon": "/vite.svg",
+        "exec": "code",
+        "i": 3
+    }
+]

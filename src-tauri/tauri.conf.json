@@ -4,21 +4,25 @@
   "version": "0.1.0",
   "identifier": "com.noctura.Drift",
   "build": {
-    "beforeDevCommand": "npm run dev",
-    "devUrl": "http://localhost:1420",
+    "beforeDevCommand": "npm run dev:frontend",
+    "devUrl": "http://localhost:1421",
     "beforeBuildCommand": "npm run build",
     "frontendDist": "../dist"
   },
   "app": {
-    "windows": [
-      {
-        "title": "Drift",
-        "width": 360,
-        "height": 800
-      }
-    ],
+    "windows": [],
     "security": {
-      "csp": null
+      "csp": "default-src 'self' ipc: http://ipc.localhost; img-src 'self' asset: app-icon: http://asset.localhost data:",
+      "assetProtocol": {
+        "enable": true,
+        "scope": [
+          "**/*",
+          "/var/**",
+          "**/.*/**",
+          "/var/lib/flatpak/exports/share/icons/**",
+          "/home/*/.local/share/icons/**"
+        ]
+      }
     }
   },
   "bundle": {
